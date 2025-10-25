@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Assignment 6</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>JavaScript Basics </h1>
+  </header>
+
+  <!-- Part 1: Introduction -->
+
+  <!-- Part 2: DOM Manipulation -->
+  <section id="part2" class="card">
+    <h2>Part 2 — DOM Manipulation</h2>
+
+    <div class="task" id="task2">
+      <h3>Task 2 — Changing Content</h3>
+      <p id="changeable-paragraph">This paragraph will change when you press the button.</p>
+      <button id="btn-change-text">Change Paragraph Text</button>
+    </div>
+
+    <div class="task" id="task3">
+      <h3>Task 3 — Changing Styles</h3>
+      <div id="style-box" class="style-box">
+        This is a box whose background and font-size can be changed.
+      </div>
+      <div class="controls">
+        <button id="btn-change-bg">Change Background Color</button>
+        <button id="btn-change-font">Increase Font Size</button>
+      </div>
+    </div>
+
+    <div class="task" id="task4">
+      <h3>Task 4 — Creating & Removing Elements</h3>
+      <ul id="item-list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+      </ul>
+      <div class="controls">
+        <button id="btn-add-item">Add Item</button>
+        <button id="btn-remove-item">Remove Last Item</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Part 3: Events -->
+  <section id="part3" class="card">
+    <h2>Part 3 — Events</h2>
+
+    <div class="task" id="task5">
+      <h3>Task 5 — Mouse Events</h3>
+      <div id="hover-box" class="hover-box">Hover over me</div>
+    </div>
+
+    <div class="task" id="task6">
+      <h3>Task 6 — Keyboard Events</h3>
+      <input id="live-input" type="text" placeholder="Type here..." />
+      <p>Current value: <span id="live-output"></span></p>
+    </div>
+
+    <div class="task" id="task7">
+      <h3>Task 7 — Form Validation </h3>
+      <form id="sample-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" />
+        </div>
+        <div class="form-row">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" />
+        </div>
+        <button type="submit">Submit</button>
+        <p id="form-error" class="error"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Part 4: Mini Project - To-Do List -->
+  <section id="part4" class="card">
+    <h2>Part 4 — Mini Project: Interactive To-Do List</h2>
+    <div id="todo-app">
+      <div class="todo-control">
+        <input id="task-input" type="text" placeholder="Enter new task..." />
+        <button id="btn-add-task">Add Task</button>
+      </div>
+      <ul id="todo-list"></ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>Bota's website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

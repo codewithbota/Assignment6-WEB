@@ -1,0 +1,212 @@
+/* ---------- Modern Refresh Style (clean & elegant) ---------- */
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #e3f2fd, #f1f8e9);
+  color: #1f1f1f;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background: #1976d2;
+  color: #fff;
+  padding: 20px 10px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 26px;
+  letter-spacing: 0.5px;
+}
+
+.meta {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Card sections */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  max-width: 800px;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Task boxes */
+.task {
+  border-left: 4px solid #1976d2;
+  background: #f8f9fa;
+  padding: 14px 16px;
+  margin-top: 16px;
+  border-radius: 8px;
+}
+
+.task h3 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #0d47a1;
+}
+
+/* Buttons */
+button {
+  background: #1976d2;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background: #1565c0;
+  transform: translateY(-2px);
+}
+
+button:active {
+  background: #0d47a1;
+  transform: translateY(0);
+}
+
+/* Controls layout */
+.controls {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Boxes for style and hover demo */
+.style-box {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #e3f2fd;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.hover-box {
+  width: 220px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  border: 2px dashed #90caf9;
+  background: #ffffff;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.hover-box:hover {
+  background: #bbdefb;
+  color: #0d47a1;
+}
+
+/* Lists */
+#item-list,
+#todo-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+#item-list li,
+#todo-list li {
+  padding: 10px 14px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+#item-list li:hover,
+#todo-list li:hover {
+  background: #e3f2fd;
+}
+
+.todo-control {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.todo-item-text {
+  flex: 1;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Form */
+.form-row {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.form-row label {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.form-row input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.2s ease;
+}
+
+.form-row input:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+.error {
+  color: #d32f2f;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.success {
+  color: #388e3c;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #555;
+}
